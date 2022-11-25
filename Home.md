@@ -83,13 +83,13 @@ Includes go before excludes. Include _.htaccess_, but exclude all other dotfiles
 
 ### Remote delete, including excluded files
 
-Use --delete-excluded instead of --delete:
+Use `--delete-excluded` instead of `--delete`:
 
 `RSYNC_OPTIONS: '--include .htaccess --exclude ".*" --recursive --delete-excluded --verbose --dry-run'`
 
 ### Remote delete, but don't delete .well-known
 
-Exclude the remote directory that is supposed to not be deleted, and make sure to use the standalone --delete option:
+Exclude the remote directory that is supposed to not be deleted, and make sure to use the standalone `--delete` option:
 
 `RSYNC_OPTIONS: '--recursive --exclude .well-known --delete --verbose --dry-run'`
 
