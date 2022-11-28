@@ -61,6 +61,10 @@ Together with [restricted rsync](https://download.samba.org/pub/rsync/rrsync.1) 
 * Should be sufficiently cross-platform due to removal of `bash` specific features.
 * May require additional installation of `ssh` and `rsync` in the environment. This is *not* required on Gitlab's _Ubuntu_ runners.
 
+### Privacy
+
+It's totally acceptable to store `SSH_HOST`, `SSH_USER`, `SSH_PORT` and `RSYNC_REMOTE_PATH` as secrets to obfuscate the upload destination on public repositories.
+
 ## Application note
 
 The author uses per-repository SSH keys and configures the receiving _rsync_ in _~/.ssh/authorized_keys_ as follows:
