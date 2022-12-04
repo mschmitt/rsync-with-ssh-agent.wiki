@@ -102,7 +102,6 @@ Exclude the remote directory that is supposed to not be deleted, and make sure t
 * https://github.com/mschmitt/littlelink/tree/persona/informal/.github/workflows
 * https://github.com/mschmitt/rsync-with-ssh-agent/blob/main/.github/workflows
 * https://github.com/mschmitt/c3esperanto-retejo/blob/main/.github/workflows
-* https://github.com/mschmitt/littlelink/tree/persona/informal/.github/workflows
 
 ## License
 
